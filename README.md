@@ -17,7 +17,7 @@ Add-in per **Autodesk Fusion 360** progettato per il flusso di lavoro **top-down
 - **Autodesk Fusion 360**
 
 ### Procedura
-1. Scarica **`SkeleterSetup.exe`** direttamente dalla sezione **[Releases](https://github.com/dariomandolesi-hash/Skeleter-Fusion360/releases/latest)** oppure dal file **[SkeleterSetup.exe](https://github.com/dariomandolesi-hash/Skeleter-Fusion360/raw/main/SkeleterSetup.exe)** presente in questo repository.
+1. Scarica direttamente **`SkeleterSetup.exe`**: **[Download SkeleterSetup.exe](https://github.com/dariomandolesi-hash/Skeleter-Fusion360/raw/main/SkeleterSetup.exe)** (oppure clicca su `SkeleterSetup.exe` nell'elenco file sopra e poi su *View raw* / *Download raw file*).
 2. Chiudi Autodesk Fusion 360 (consigliato).
 3. Avvia **`SkeleterSetup.exe`** facendo doppio clic.
    - *(Se Windows SmartScreen mostra un avviso perché il file non è firmato digitalmente, clicca **Ulteriori informazioni** → **Esegui comunque**).*
